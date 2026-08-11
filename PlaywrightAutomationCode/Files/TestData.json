@@ -1,0 +1,30 @@
+{
+    "TestData1": {
+        "Name": "Quality",
+        "Email": "Quality@gmail.com",
+        "phone": "8908908900",
+        "address": "hyderabad",
+        "wikipedia": "testing"
+    },
+    "TestData2": {
+        "Name": "playwright",
+        "Email": "playwright@gmail.com",
+        "phone": "6789067890",
+        "address": "bangalore",
+        "wikipedia": "selenium"
+    },
+    "TestData3": {
+        "Name": "screen",
+        "Email": "screen@gmail.com",
+        "phone": "5678907890",
+        "address": "chennai",
+        "wikipedia": "javascript"
+    },
+    "CredentialsOrangeHRM":{
+        "username":"Admin",
+        "password":"admin123",
+        "url":"https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+        "title":"OrangeHRM",
+        "usernameFYP":"Quality"
+    }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "page-object-model;verify-admin-page",
+        "keyword": "Scenario",
+        "line": 20,
+        "name": "Verify admin page",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 8878392200
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 23,
+            "name": "min and max",
+            "match": {
+              "location": "PlaywrightAutomationCode\\StepDefinition\\OrangeHRMApplication.ts:88"
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@method",
+            "line": 19
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "page-object-model",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Page object model",
+    "tags": [],
+    "uri": "PlaywrightAutomationCode\\FeatureFiles\\POM.feature"
+  }
+]
